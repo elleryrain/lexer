@@ -338,8 +338,7 @@ function parseOutput(): AstNamespace.OutputNode {
 
 function main(): void {
   const program: string = `программа X;
-    переменные y,z: целые;
-      i: целые;
+    переменные y,z,i: целые;
     z=0;
     цикл i от 1 до 10 выполнить
     z=z*y;
